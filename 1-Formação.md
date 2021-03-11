@@ -7,6 +7,9 @@
 [Provedor de Internet para 18 assinantes com R$ 529,00](https://www.youtube.com/watch?v=7sIPrsGI018) <br>
 [Provedor de Internet para 18 assinantes com R$ 529,00 - Parte 2](https://www.youtube.com/watch?v=cKlZjnvOJQo) <br>
 
+[Curso de fibra óptica ftth para montar um provedor de internet do zero](https://www.hotmart.com/product/montando-seu-propio-kit-de-instalacao-ftth-para-vender-aos-provedores-de-internet-via-fibra-usando-a-maquina-de-fusao) <br>
+[CURSO PROVEDOR DE INTERNET](https://www.i7telecom.com.br/produto/curso-provedor-de-internet/) <br>
+
 **Outros**
 
 [Perguntas Frequentes - FAQ](https://www.youtube.com/watch?v=XtJawholQUI&list=PL8Ie88GityJm6FYZzQCzqIepaxKXQMYbK) <br>
