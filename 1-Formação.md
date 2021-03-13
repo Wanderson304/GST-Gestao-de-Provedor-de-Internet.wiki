@@ -4,6 +4,10 @@
 [MEU PROVEDOR DE INTERNET COM FIBRA ÓPTICA!!!](https://www.youtube.com/watch?v=MDLrMKrKHK0) <br>
 [COMO MONTAR UM PROVEDOR DE INTERNET - Dicas de Ouro](https://www.youtube.com/watch?v=3YeoKMtFsVg) <br>
 
+[Instalação Completa de um Sistema GPON I SLA 01](https://www.youtube.com/watch?v=cxb4_GcrQ0c) <br>
+[Contextualizando Instrumentos de teste de Fibra Óptica I SLA 02](https://www.youtube.com/watch?v=CbpfHeV8UyA) <br>
+[Entenda o funcionamento da Fibra Óptica I SLA 03](https://www.youtube.com/watch?v=JlAIyP8sPoA) <br>
+
 [Provedor de Internet para 18 assinantes com R$ 529,00](https://www.youtube.com/watch?v=7sIPrsGI018) <br>
 [Provedor de Internet para 18 assinantes com R$ 529,00 - Parte 2](https://www.youtube.com/watch?v=cKlZjnvOJQo) <br>
 
@@ -15,5 +19,4 @@
 [Perguntas Frequentes - FAQ](https://www.youtube.com/watch?v=XtJawholQUI&list=PL8Ie88GityJm6FYZzQCzqIepaxKXQMYbK) <br>
 [Como é a Vida de Dono de Pequeno Provedor de internet](https://www.youtube.com/watch?v=dTwysMP2-5c) <br>
 [COMO MONTAR SEU PROPRIO SERVIDOR DE INTERNET 100% FIBRA ÓPTICA /COM QUALIDADE](https://www.youtube.com/watch?v=OslbXT8qWlU) <br>
-[Instalação Completa de um Sistema GPON I SLA 01](https://www.youtube.com/watch?v=cxb4_GcrQ0c) <br>
 
