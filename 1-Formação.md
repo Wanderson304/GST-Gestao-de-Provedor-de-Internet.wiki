@@ -14,4 +14,6 @@
 
 [Perguntas Frequentes - FAQ](https://www.youtube.com/watch?v=XtJawholQUI&list=PL8Ie88GityJm6FYZzQCzqIepaxKXQMYbK) <br>
 [Como é a Vida de Dono de Pequeno Provedor de internet](https://www.youtube.com/watch?v=dTwysMP2-5c) <br>
+[COMO MONTAR SEU PROPRIO SERVIDOR DE INTERNET 100% FIBRA ÓPTICA /COM QUALIDADE](https://www.youtube.com/watch?v=OslbXT8qWlU) <br>
+[Instalação Completa de um Sistema GPON I SLA 01](https://www.youtube.com/watch?v=cxb4_GcrQ0c) <br>
 
