@@ -7,6 +7,7 @@
 [Instalação Completa de um Sistema GPON I SLA 01](https://www.youtube.com/watch?v=cxb4_GcrQ0c) <br>
 [Contextualizando Instrumentos de teste de Fibra Óptica I SLA 02](https://www.youtube.com/watch?v=CbpfHeV8UyA) <br>
 [Entenda o funcionamento da Fibra Óptica I SLA 03](https://www.youtube.com/watch?v=JlAIyP8sPoA) <br>
+[Ferramentas básicas para iniciar um provedor na Fibra Óptica I SLA 11](https://www.youtube.com/watch?v=r5R3BQsyexk) <br>
 
 [Provedor de Internet para 18 assinantes com R$ 529,00](https://www.youtube.com/watch?v=7sIPrsGI018) <br>
 [Provedor de Internet para 18 assinantes com R$ 529,00 - Parte 2](https://www.youtube.com/watch?v=cKlZjnvOJQo) <br>
