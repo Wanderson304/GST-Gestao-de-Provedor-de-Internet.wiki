@@ -14,6 +14,7 @@
 
 [Curso de fibra óptica ftth para montar um provedor de internet do zero](https://www.hotmart.com/product/montando-seu-propio-kit-de-instalacao-ftth-para-vender-aos-provedores-de-internet-via-fibra-usando-a-maquina-de-fusao) <br>
 [CURSO PROVEDOR DE INTERNET](https://www.i7telecom.com.br/produto/curso-provedor-de-internet/) <br>
+[PROJETOS FTTH 2.0](https://projetosftth.com.br/ftth2?fbclid=IwAR0WSmTg3sIZteyHphLOeC--GBNWQSk7dxUWfEu2sxCKjJDhtR83SXRQg70) <br>
 
 **Outros**
 
