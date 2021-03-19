@@ -3,3 +3,4 @@
 [Loucos por telecom](https://www.youtube.com/channel/UCWPZRxOJ36fhpX5qn3W4yCA) <br>
 [Allan Caldas](https://www.youtube.com/user/allacmc/featured) <br>
 [Thiago Buenaño](https://www.youtube.com/channel/UCMwau4zUQL0kxDYrndAfj-w) <br>
+[Profissão FTTX](https://www.youtube.com/watch?v=oByjPzhenos) <br>
