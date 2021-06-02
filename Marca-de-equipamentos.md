@@ -1,4 +1,4 @@
 **Marca de equipamentos**
 
-_Microtik _ <br>
+_Microtik_ <br>
 _Ubiquit_ 
