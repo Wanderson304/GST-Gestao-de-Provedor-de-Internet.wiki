@@ -3,7 +3,9 @@
 [MONTANDO MEU PROVEDOR DE INTERNET REDE METRO BARATO](https://www.youtube.com/watch?v=FZZ0fXVRHrc) <br>
 [MEU PROVEDOR DE INTERNET COM FIBRA ÓPTICA!!!](https://www.youtube.com/watch?v=MDLrMKrKHK0) <br>
 [COMO MONTAR UM PROVEDOR DE INTERNET - Dicas de Ouro](https://www.youtube.com/watch?v=3YeoKMtFsVg) <br>
+
 [COMO MONTAR MEU PROVEDOR DE INTERNET BASICO](https://www.youtube.com/watch?v=0YrL4GSKhKQ) <br>
+[MONTANDO MEU PROVEDOR DE INTERNET REDE METRO BARATO](https://www.youtube.com/watch?v=FZZ0fXVRHrc&t=1362s) <br>
 
 [Instalação Completa de um Sistema GPON I SLA 01](https://www.youtube.com/watch?v=cxb4_GcrQ0c) <br>
 [Contextualizando Instrumentos de teste de Fibra Óptica I SLA 02](https://www.youtube.com/watch?v=CbpfHeV8UyA) <br>
