@@ -11,11 +11,12 @@
 
 [Estrutura provedor rede cabeada basica](https://www.youtube.com/watch?v=Ogcrc7YBzd0) <br>
 
-**Provedor de internet via rádio**
+**Provedor de internet via rádio/Wifi**
 
 [Como Montar um Provedor via Rádio 100% Ubiquiti](https://www.youtube.com/watch?v=ienKmEZ7um4&t=1338s) <br>
 [Montando um provedor via rádio para 100 clientes](https://www.youtube.com/watch?v=YJuGz3Ep3lg) <br>
 [ROVEDOR DE INTERNET WIFI 5.8GHZ](https://www.youtube.com/watch?v=klwZ5An20bU) <br>
+[COMO MONTA MEU PROVEDOR WIFI](https://www.youtube.com/watch?v=XqQG6ZDOp6Q) <br>
 
 
 
