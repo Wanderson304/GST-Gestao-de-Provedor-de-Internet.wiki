@@ -2,12 +2,12 @@
 
 **Bases**
 
-1 - _**Provedor de Internet via Cabo**_ <br>
-2 - _**Provedor de Internet via Rádio/Wi-fi**_
+1º - _**Provedor de Internet via Cabo**_ <br>
+2º - _**Provedor de Internet via Rádio/Wi-fi**_
 
 **Intermediário**
 
-3 - _**Provedor de internet vai Fibra**_
+3º - _**Provedor de internet vai Fibra**_
 
 **Dicas**
 
