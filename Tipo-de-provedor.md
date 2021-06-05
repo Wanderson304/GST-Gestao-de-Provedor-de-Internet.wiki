@@ -7,8 +7,8 @@
 [ESTRUTURA PROVEDOR MIKROTIK + OLT FIBRA](https://www.youtube.com/watch?v=v-1pCcltqHY) <br>
 [MONTE SEU PROVEDOR VIA FIBRA ÓPTICA DO ZERO](https://www.youtube.com/watch?v=kG5N0lItfrE) <br>
 [QUERO MONTAR MEU PROVEDOR DE INTERNET "REDE METRO COM MIKROTIK""](https://www.youtube.com/watch?v=02tavVJxp_I) <br>
-[O que é preciso para montar um Provedor FTTH? I ALLAN RECOMENDA 4](https://www.youtube.com/watch?v=c-8ju-bYi5M) <br>
 
+[O que é preciso para montar um Provedor FTTH? I ALLAN RECOMENDA 4](https://www.youtube.com/watch?v=c-8ju-bYi5M) <br>
 [Instalação Completa de um Sistema GPON I SLA 01](https://www.youtube.com/watch?v=cxb4_GcrQ0c&t=12s) 
 []()
 
