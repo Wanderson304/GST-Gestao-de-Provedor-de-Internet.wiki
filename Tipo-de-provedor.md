@@ -15,8 +15,7 @@
 
 [Como Montar um Provedor via Rádio 100% Ubiquiti](https://www.youtube.com/watch?v=ienKmEZ7um4&t=1338s) <br>
 [Montando um provedor via rádio para 100 clientes](https://www.youtube.com/watch?v=YJuGz3Ep3lg) <br>
-
-[Como Montar um Provedor via Rádio 100% Ubiquit](https://www.youtube.com/watch?v=XqQG6ZDOp6Q) <br>
+[ROVEDOR DE INTERNET WIFI 5.8GHZ](https://www.youtube.com/watch?v=klwZ5An20bU) <br>
 
 
 
