@@ -7,7 +7,7 @@
 
 **Provedor de internet via Cabo**
 
-[Provedor de internet via Fibra]() <br>
+[Estrutura provedor rede cabeada basica](https://www.youtube.com/watch?v=Ogcrc7YBzd0) <br>
 
 **Provedor de internet via rádio**
 
