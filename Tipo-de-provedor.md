@@ -12,6 +12,7 @@
 **Provedor de internet via rádio**
 
 [Como Montar um Provedor via Rádio 100% Ubiquiti](https://www.youtube.com/watch?v=ienKmEZ7um4&t=1338s) <br>
+[Montando um provedor via rádio para 100 clientes](https://www.youtube.com/watch?v=YJuGz3Ep3lg) <br>
 
 
 
