@@ -11,7 +11,7 @@
 
 **Provedor de internet via rádio**
 
-[Provedor de internet via rádio]() <br>
+[Como Montar um Provedor via Rádio 100% Ubiquiti](https://www.youtube.com/watch?v=ienKmEZ7um4&t=1338s) <br>
 
 
 
