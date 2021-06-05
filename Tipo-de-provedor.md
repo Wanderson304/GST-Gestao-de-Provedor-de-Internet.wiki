@@ -17,6 +17,8 @@
 [Montando um provedor via rádio para 100 clientes](https://www.youtube.com/watch?v=YJuGz3Ep3lg) <br>
 [ROVEDOR DE INTERNET WIFI 5.8GHZ](https://www.youtube.com/watch?v=klwZ5An20bU) <br>
 [COMO MONTA MEU PROVEDOR WIFI](https://www.youtube.com/watch?v=XqQG6ZDOp6Q) <br>
+[Montando um provedor wi-fi gastando pouco em 2018](https://www.youtube.com/watch?v=GS1lW_Yj0Yc) <br>
+[como Montar o Kit Provedor wifi Profissional](https://www.youtube.com/watch?v=r-dWRmPcFqY) <br>
 
 
 
