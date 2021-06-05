@@ -6,6 +6,7 @@
 [Como iniciar um pequeno provedor Wi-Fi](https://www.youtube.com/watch?v=c1maLnOLeLQ) <br>
 [ESTRUTURA PROVEDOR MIKROTIK + OLT FIBRA](https://www.youtube.com/watch?v=v-1pCcltqHY) <br>
 [MONTE SEU PROVEDOR VIA FIBRA ÓPTICA DO ZERO](https://www.youtube.com/watch?v=kG5N0lItfrE) <br>
+[QUERO MONTAR MEU PROVEDOR DE INTERNET "REDE METRO COM MIKROTIK""](https://www.youtube.com/watch?v=02tavVJxp_I) <br>
 
 **Provedor de internet via Cabo**
 
