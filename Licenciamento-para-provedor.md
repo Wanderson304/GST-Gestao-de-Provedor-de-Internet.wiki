@@ -1,6 +1,7 @@
 **Licenciamento para provedor**
 
 [SCM E COMPARTILHAMENTO DE POSTE - COMO LEGALIZAR O SEU PROVEDOR DE INTERNET](https://www.youtube.com/watch?v=SUYH_Rnz8Y0) <br>
+[Como Tirar o seu ASN I PODCAST MILIONÁRIOS](https://www.youtube.com/watch?v=yfKsvUDgaL0) <br>
 
 **Empresas de consultoria de licenciamento**
 
