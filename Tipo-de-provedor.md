@@ -23,6 +23,7 @@
 **Geral**
 
 [10 PRINCIPAIS ERROS DO PROVEDOR VIA RADIO COM JOSÉ ALVES](https://www.youtube.com/watch?v=NbzS8AMnZsM) <br>
+[Treinamento Provedor Wireless - EAD](https://www.hotmart.com/product/treinamento-provedor-wireless-ead/C10095188Y) <br>
 
 **_Ubiquiti_**
 
