@@ -26,6 +26,7 @@
 [COMO MONTA MEU PROVEDOR WIFI](https://www.youtube.com/watch?v=XqQG6ZDOp6Q) <br>
 [Montando um provedor wi-fi gastando pouco em 2018](https://www.youtube.com/watch?v=GS1lW_Yj0Yc) <br>
 [como Montar o Kit Provedor wifi Profissional](https://www.youtube.com/watch?v=r-dWRmPcFqY) <br>
+[PROVEDOR WIFI COM MIKROTIK MODO SIMPLES E FACIL](https://www.youtube.com/watch?v=4jEs5OJrQ4A) <br>
 
 
 
