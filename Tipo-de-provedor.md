@@ -20,6 +20,10 @@
 
 **Provedor de internet via rádio/Wifi**
 
+**Geral**
+
+[10 PRINCIPAIS ERROS DO PROVEDOR VIA RADIO COM JOSÉ ALVES](https://www.youtube.com/watch?v=NbzS8AMnZsM) <br>
+
 **_Ubiquiti_**
 
 [Como Montar um Provedor via Rádio 100% Ubiquiti](https://www.youtube.com/watch?v=ienKmEZ7um4&t=1338s) <br>
