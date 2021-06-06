@@ -1,0 +1,1 @@
+**Licenciamento para provedor**
