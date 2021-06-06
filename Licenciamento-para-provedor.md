@@ -4,5 +4,6 @@
 
 **Empresas de consultoria de licenciamento**
 
+[Grupo Completa Telecom](https://completta.com.br/) <br>
 [Projetar / consultoria](https://projetarconsultoria.com/) <br>
 [Solintel](https://www.solintel.com.br/?)
