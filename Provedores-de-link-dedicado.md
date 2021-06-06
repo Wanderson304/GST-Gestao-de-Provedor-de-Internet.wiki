@@ -1,7 +1,8 @@
 **Provedores de link dedicado**
 
 [Site para localizar provedor de intent](https://melhorplano.net/) <br>
-[Como Tirar o seu ASN I PODCAST MILIONÁRIOS](https://www.youtube.com/watch?v=yfKsvUDgaL0) <br>
+
+**Fornecedores**
 
 [Eletronet](https://www.eletronet.com/) <br>
 [Wikitelecom](http://www.wikitelecom.com.br/) <br>
