@@ -2,8 +2,9 @@
 
 **Bases**
 
-1º - _**Provedor de Internet via Cabo**_ <br>
-2º - _**Provedor de Internet via Rádio/Wi-fi**_
+1º - _**Provedor de Internet via Cabo**_  - (Inicie distribuído via suíte)<br>
+2º - _**Provedor de Internet via Satélite para regiões sem infra**_ - Veja se é possível distribuir via cabo<br>
+3º - _**Provedor de Internet via Rádio/Wi-fi**_ - Para centro ou onde considerar viável <br>
 
 **Intermediário**
 
