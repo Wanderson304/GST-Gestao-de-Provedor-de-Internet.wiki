@@ -1,1 +1,8 @@
 **Licenciamento para provedor**
+
+[SCM E COMPARTILHAMENTO DE POSTE - COMO LEGALIZAR O SEU PROVEDOR DE INTERNET](https://www.youtube.com/watch?v=SUYH_Rnz8Y0) <br>
+
+**Empresas de consultoria de licenciamento**
+
+[Projetar / consultoria](https://projetarconsultoria.com/) <br>
+[Solintel](https://www.solintel.com.br/?)
