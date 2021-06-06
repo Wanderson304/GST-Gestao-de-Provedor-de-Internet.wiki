@@ -36,6 +36,6 @@
 [ESTRUTURA BASICA PROVEDOR WI-FI COM PRECO BAIXO!](https://www.youtube.com/watch?v=ahOW5QS0zNw) <br>
 [Configuração de Mikrotik Ponto a Ponto Flexwave ANX SXT R52Hn Rb711 5HnD](https://www.youtube.com/watch?v=g3BuOt5CIbY) <br>
 [MIKROTIK ANTENA SXT PONTO A PONTO](https://www.youtube.com/watch?v=wOhOT5mejY4) <br>
-
+[Planejamento do Enlace](https://mum.mikrotik.com/presentations/BR15/presentation_2982_1446826498.pdf) <br>
 
 
