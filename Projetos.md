@@ -3,7 +3,7 @@
 **Bases**
 
 1º - _**Provedor de Internet via Cabo**_  - (Inicie distribuído via suíte)<br>
-2º - _**Vida de Wi-fi - Host Spot**_  - <br>
+2º - _**Vida de Wi-fi - Host Spot**_  - Faça com Microtik <br>
 2º - _**Provedor de Internet via Satélite para regiões sem infra**_ - Veja se é possível distribuir via cabo<br>
 3º - _**Provedor de Internet via Rádio/Wi-fi**_ - Para centro ou onde considerar viável <br>
 
