@@ -20,6 +20,8 @@
 
 **Provedor de internet via rádio/Wifi**
 
+**_Ubiquiti_**
+
 [Como Montar um Provedor via Rádio 100% Ubiquiti](https://www.youtube.com/watch?v=ienKmEZ7um4&t=1338s) <br>
 [Montando um provedor via rádio para 100 clientes](https://www.youtube.com/watch?v=YJuGz3Ep3lg) <br>
 [ROVEDOR DE INTERNET WIFI 5.8GHZ](https://www.youtube.com/watch?v=klwZ5An20bU) <br>
@@ -27,6 +29,8 @@
 [Montando um provedor wi-fi gastando pouco em 2018](https://www.youtube.com/watch?v=GS1lW_Yj0Yc) <br>
 [como Montar o Kit Provedor wifi Profissional](https://www.youtube.com/watch?v=r-dWRmPcFqY) <br>
 [PROVEDOR WIFI COM MIKROTIK MODO SIMPLES E FACIL](https://www.youtube.com/watch?v=4jEs5OJrQ4A) <br>
+
+**_Microtiki_**
 
 
 
