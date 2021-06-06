@@ -13,3 +13,7 @@
 **Dicas**
 
 [Como montar um provedor de internet: etapas para prestação de serviços de banda larga](https://www.cianet.com.br/blog/infraestrutura-e-tecnologia/como-montar-provedor-de-internet/) <br>
+
+**Obs:**
+
+- sempre faça teste piloto. Distribua internet durante 20 dias para uma determinada quantidade de clientes <br>
