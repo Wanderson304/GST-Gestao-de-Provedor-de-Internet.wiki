@@ -31,6 +31,8 @@
 [PROVEDOR WIFI COM MIKROTIK MODO SIMPLES E FACIL](https://www.youtube.com/watch?v=4jEs5OJrQ4A) <br>
 [Planejamento de Enlaces PTP e PTMP no airLink](https://www.youtube.com/watch?v=XeIQs-S6-o8) <br>
 
+[COMO MONTAR UM MINI PROVEDOR](https://www.youtube.com/watch?v=M3YU5UzkAoM) <br>
+
 **_Microtiki_**
 
 [ESTRUTURA BASICA PROVEDOR WI-FI COM PRECO BAIXO!](https://www.youtube.com/watch?v=ahOW5QS0zNw) <br>
