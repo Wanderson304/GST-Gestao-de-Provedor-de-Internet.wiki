@@ -1,5 +1,13 @@
 **Formação**
 
+**Observações muito importante**
+
+Foco em distribuição via Radio (Mikrotik) - Para interiores e locais sem infra. <br>
+Foco em distribuição de Wifi (Mikrotik e Ubiquit-Unifi), via ponto de acesso. <br>
+Foco em distribuição via Fibra para cidades centros. <br>
+
+**Cursos**
+
 [MONTANDO MEU PROVEDOR DE INTERNET REDE METRO BARATO](https://www.youtube.com/watch?v=FZZ0fXVRHrc) <br>
 [MEU PROVEDOR DE INTERNET COM FIBRA ÓPTICA!!!](https://www.youtube.com/watch?v=MDLrMKrKHK0) <br>
 [COMO MONTAR UM PROVEDOR DE INTERNET - Dicas de Ouro](https://www.youtube.com/watch?v=3YeoKMtFsVg) <br>
