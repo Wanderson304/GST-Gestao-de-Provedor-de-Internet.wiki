@@ -14,6 +14,7 @@
 **Dicas**
 
 [Como montar um provedor de internet: etapas para prestação de serviços de banda larga](https://www.cianet.com.br/blog/infraestrutura-e-tecnologia/como-montar-provedor-de-internet/) <br>
+[Curso Projeto Provedor De Internet Via Rádio [atualizado 2019]](https://produto.mercadolivre.com.br/MLB-1272737339-projeto-provedor-de-internet-via-radio-atualizado-2019-_JM#position=2&search_layout=grid&type=item&tracking_id=7a308d39-d785-4853-a0f1-c30f7f9fd22d) <br>
 
 **Obs:**
 
