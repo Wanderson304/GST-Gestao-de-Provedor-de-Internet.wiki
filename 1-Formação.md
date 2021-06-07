@@ -2,9 +2,9 @@
 
 **Observações muito importante**
 
-Foco em distribuição via Radio (Mikrotik) - Para interiores e locais sem infra. <br>
-Foco em distribuição de Wifi (Mikrotik e Ubiquit-Unifi), via ponto de acesso. <br>
-Foco em distribuição via Fibra para cidades centros. <br>
+- Foco em distribuição via Radio (Mikrotik) longa distância - Para interiores e locais sem infra. <br>
+- Foco em distribuição de Wifi (Mikrotik e Ubiquit-Unifi), via ponto de acesso. <br>
+- Foco em distribuição via Fibra para cidades centros. <br>
 
 **Cursos**
 
