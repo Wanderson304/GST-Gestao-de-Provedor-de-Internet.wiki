@@ -1,2 +1,0 @@
-**Infraestrutura de antena - Rádio**
-
