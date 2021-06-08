@@ -9,9 +9,9 @@
 [QUERO MONTAR MEU PROVEDOR DE INTERNET "REDE METRO COM MIKROTIK""](https://www.youtube.com/watch?v=02tavVJxp_I) <br>
 
 [O que é preciso para montar um Provedor FTTH? I ALLAN RECOMENDA 4](https://www.youtube.com/watch?v=c-8ju-bYi5M) <br>
-[Instalação Completa de um Sistema GPON I SLA 01](https://www.youtube.com/watch?v=cxb4_GcrQ0c&t=12s) 
-[Instalação Completa de um Sistema GPON I SLA 02](https://www.youtube.com/watch?v=CbpfHeV8UyA&t=44s)
-[Instalação Completa de um Sistema GPON I SLA 03](https://www.youtube.com/watch?v=JlAIyP8sPoA&t=65s)
+[Instalação Completa de um Sistema GPON I SLA 01](https://www.youtube.com/watch?v=cxb4_GcrQ0c&t=12s) <br>
+[Instalação Completa de um Sistema GPON I SLA 02](https://www.youtube.com/watch?v=CbpfHeV8UyA&t=44s) <br>
+[Instalação Completa de um Sistema GPON I SLA 03](https://www.youtube.com/watch?v=JlAIyP8sPoA&t=65s)<br> 
 [Link de fibra óptica ponto a ponto em detalhes](https://www.youtube.com/watch?v=ANGE1Ci27rM) <br>
 [PROVEDOR DE INTERNET - REDE METRO COM PoE](https://www.youtube.com/watch?v=yyp01INHuvE) <br>
 
