@@ -12,8 +12,10 @@
 [Instalação Completa de um Sistema GPON I SLA 01](https://www.youtube.com/watch?v=cxb4_GcrQ0c&t=12s) 
 [Instalação Completa de um Sistema GPON I SLA 02](https://www.youtube.com/watch?v=CbpfHeV8UyA&t=44s)
 [Instalação Completa de um Sistema GPON I SLA 03](https://www.youtube.com/watch?v=JlAIyP8sPoA&t=65s)
+[Link de fibra óptica ponto a ponto em detalhes](https://www.youtube.com/watch?v=ANGE1Ci27rM) <br>
 
-{Home](https://github.com/Wanderson304/GSTI-Redes/wiki/Redes-FTTH) <br>
+[Home](https://github.com/Wanderson304/GSTI-Redes/wiki/Redes-FTTH) <br>
+
 **Provedor de internet via Cabo**
 
 [Estrutura provedor rede cabeada basica](https://www.youtube.com/watch?v=Ogcrc7YBzd0) <br>
