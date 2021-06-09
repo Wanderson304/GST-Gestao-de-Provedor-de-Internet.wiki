@@ -49,6 +49,6 @@
 [MIKROTIK ANTENA SXT PONTO A PONTO](https://www.youtube.com/watch?v=wOhOT5mejY4) <br>
 [Planejamento do Enlace](https://mum.mikrotik.com/presentations/BR15/presentation_2982_1446826498.pdf) <br>
 [Mikrotik PPPoE Server Uma antena para cada interface](https://www.youtube.com/watch?v=FtunpdaLu24) <br>
-[Estrutura de provedor WI-FI - CRIAÇÃO DE ESTRUTURA](https://www.youtube.com/watch?v=LiVTqmMfKtE&list=PLThdtenFGVXei81gqi9P0g_mV0qRj-2fI) **TOP**<br>
+[Estrutura de provedor WI-FI - CRIAÇÃO DE ESTRUTURA](https://www.youtube.com/watch?v=LiVTqmMfKtE&list=PLThdtenFGVXei81gqi9P0g_mV0qRj-2fI) - **LABORATÓRIO PRÁTICO**<br>
 
 
