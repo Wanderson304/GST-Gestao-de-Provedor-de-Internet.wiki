@@ -1,5 +1,10 @@
 **Sistema para gestão de provedor**
 
 [MK-Auth](http://mk-auth.com.br/) <br>
+
+[Mk-auth Passo a Passo](https://www.youtube.com/watch?v=y0R56jTgKhY) <br>
+[SISTEMA MK-AUTH - INSTALAÇÃO E DICAS](https://www.youtube.com/watch?v=MmVF-Nho7PU) <br>
+[Mk-Auth em funcionamento Autenticação via pppoe](https://www.youtube.com/watch?v=-nQ1UumMYFA) <br>
+
 [SGP](http://sgp8.hospedagemdesites.ws/)
 [7 Melhores softwares para provedores de internet](https://www.galaxpay.com.br/post/6-melhores-softwares-para-provedores-de-internet/185) <br>
