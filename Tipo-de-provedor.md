@@ -40,6 +40,8 @@
 [Planejamento de Enlaces PTP e PTMP no airLink](https://www.youtube.com/watch?v=XeIQs-S6-o8) <br>
 
 [COMO MONTAR UM MINI PROVEDOR](https://www.youtube.com/watch?v=M3YU5UzkAoM) <br>
+[Conheça nosso POP (ponto de acesso) via rádio para 50 clientes](https://www.youtube.com/watch?v=BDpYrnSCy_g) <br>
+[Conheça nosso POP de 200 clientes (torre via rádio)](https://www.youtube.com/watch?v=vCeHvbhLx-Q) <br>
 
 **_Microtiki_**
 
