@@ -9,6 +9,7 @@
 [Link dedicado Vivo](https://www.meulinkdedicado.com.br/) <br>
 [Link banda larga Claro](https://www.megaplanos.com.br/assinar-claro/maracacume-ma) <br>
 [internetsatelite](https://www.internetsatelite.tv.br/) - Internet via satelite (Veja o plano de 20 mega)<br>
+[Link VIVO 600 mb na avenida Dayse de sousa](https://planosvivointernet.com.br/vivo-fibra?utm_medium=google&campaignid=12608588769&utm_campaign=ftthmarca_seg&adgroupid=125593248371&utm_source=vivo_internet&utm_term=vivo%20internet&matchtype=p&keywordtype&utm_content=517888942686&device=c&adposition&feeditemid&loc_physical_ms=1031811&gclid=CjwKCAjw2ZaGBhBoEiwA8pfP_lr9UH6IhQzjBS5ZK0xdw7RsxYrGqpTBlzErYqxn8GYWlD7yfv8sDBoCApUQAvD_BwE) - Contrate e leve para os bairros <br>
 
 **Banda larg**
 
