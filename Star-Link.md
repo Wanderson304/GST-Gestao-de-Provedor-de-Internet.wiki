@@ -1,0 +1,19 @@
+**Star Link**
+
+[INTERNET DA STARLINK PODE SER COMPARTILHADA PARA OUTRAS PESSOAS O QUE VOCÊ ACHA?](youtube.com/watch?v=7LF3omtyMLQ) <br>
+[MONTE UM PROVEDOR USANDO A INTERNET STARLINK PARA COMPARTILHAR](https://www.youtube.com/watch?v=YyN8MrLxU74) <br>
+[Starlink modo Bridge com Mikrotik (removendo roteador da starlink gen1) Testes de Velocidade](https://www.youtube.com/watch?v=B824-mGa0ss) <br>
+[COMO LIGAR OUTRO ROTEADOR NA STARLINK?](https://www.youtube.com/watch?v=RAkchM4zdKU) <br>
+[StarLink: Montagem e primeiras configurações](https://www.youtube.com/watch?v=KYb9nXHFflY) <br>
+[Maneira correta de montar starlink](https://www.youtube.com/watch?v=cKT5IxeHBL4) <br>
+
+[ESTRUTURA PARA REDE CLIENTE INTERNET STARLINK - SATELITE ROUTER MIKROTIK](https://www.youtube.com/watch?v=ZTO2SSUi2Jk) <br>
+[Estrutura Provedor Com StarLink para 10 casas Parte 01](https://www.youtube.com/watch?v=3UyhEcTlatA) <br>
+[Estrutura Provedor Com StarLink para 10 casas Parte 02](https://www.youtube.com/watch?v=wLVpboxAp5I) <br>
+
+**Consultores de implantação**
+
+[Emerson Luis](https://www.youtube.com/watch?v=bkabxB3ZLYQ) <br>
+[Provedor Com Thiago Silva](https://www.youtube.com/@sabedoriacomthiago) <br>
+
+
