@@ -8,6 +8,15 @@
 [Instalando Mkauth](https://www.youtube.com/watch?v=35NYwEQyrV0&list=RDCMUCRlmpwZNuxK5rVhQD1O5_dg&start_radio=1&rv=35NYwEQyrV0&t=6) <br>
 [Mkauth instalacao utilizacao](https://cursostelecom.com.br/mkauth-instalacao-utilizacao/) <br>
 
+[Monte seu Provedor de internet (versão 2019)](https://www.udemy.com/course/monte-seu-provedor/) <br>
+[MK-Auth Instalação e Utilização (versão 2019)](https://www.udemy.com/course/mk-auth-completo/) - Sistema de gestão de Provedor <br> 
+[Como instalar o mkauth corretamente?](https://www.youtube.com/watch?v=zsEDI5unpa0) <br>
+[Tutorial Mk-Auth na Nuvem via VPN com Mikrotik (Script sincronia PPPoE e ativação PPPoE Local)](https://www.youtube.com/watch?v=x-Hon6beG0Y) <br>
+[Curso Básico MK AUTH](https://www.youtube.com/watch?v=Hv7bHMGDBfo&list=PLt_Q5rqbHhOO0biagBQh_CDq8Hqx2gHr0) <br> 
+[Como criar PLANOS DE ACESSO no MK-AUTH](https://www.youtube.com/watch?v=WkbPAJPm6KY) <br>
+
+[iungoweb - Envie Mensagens Automáticas via Whatsapp pelo seu Mk-Auth (boleto, imagem, vídeo, etc)](https://www.youtube.com/watch?v=C4DRYzO_6Dk) <br>
+
 **SGP** - [Site](http://sgp8.hospedagemdesites.ws/)
 
 **Outros**
