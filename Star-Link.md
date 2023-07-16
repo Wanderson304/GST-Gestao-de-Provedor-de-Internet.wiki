@@ -7,7 +7,8 @@
 [StarLink: Montagem e primeiras configurações](https://www.youtube.com/watch?v=KYb9nXHFflY) <br>
 [Maneira correta de montar starlink](https://www.youtube.com/watch?v=cKT5IxeHBL4) <br>
 
-[ESTRUTURA PARA REDE CLIENTE INTERNET STARLINK - SATELITE ROUTER MIKROTIK](https://www.youtube.com/watch?v=ZTO2SSUi2Jk) <br>
+[ESTRUTURA PARA REDE CLIENTE INTERNET STARLINK // [[CABO]]- SATELITE ROUTER MIKROTIK](https://www.youtube.com/watch?v=LtSKrXhncjA) <br>
+[ESTRUTURA PARA REDE CLIENTE INTERNET STARLINK // [[RADIO]] - SATELITE ROUTER MIKROTIK](https://www.youtube.com/watch?v=ZTO2SSUi2Jk) <br>
 [Estrutura Provedor Com StarLink para 10 casas Parte 01](https://www.youtube.com/watch?v=3UyhEcTlatA) <br>
 [Estrutura Provedor Com StarLink para 10 casas Parte 02](https://www.youtube.com/watch?v=wLVpboxAp5I) <br>
 
