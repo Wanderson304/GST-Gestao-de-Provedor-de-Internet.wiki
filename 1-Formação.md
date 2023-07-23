@@ -46,4 +46,4 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [COMO MONTAR SEU PROPRIO SERVIDOR DE INTERNET 100% FIBRA ÓPTICA /COM QUALIDADE](https://www.youtube.com/watch?v=OslbXT8qWlU) <br>
 [DESCOMPLICANDO SISTEMA GEPON](https://www.youtube.com/watch?v=UH_IMAttev8) <br>
 [Instalação Rural, Internet Via Rádio + Rede Metro!!](https://www.youtube.com/watch?v=mRIWTVKwsco) <br>
-
+[PTP de 6,32Km Com Cabo Drop](https://www.youtube.com/playlist?list=PLM3Ul-5dVG4WLliO7EMshgCHH1hwbQzNk) <br>
