@@ -48,3 +48,4 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [Instalação Rural, Internet Via Rádio + Rede Metro!!](https://www.youtube.com/watch?v=mRIWTVKwsco) <br>
 [PTP de 6,32Km Com Cabo Drop](https://www.youtube.com/playlist?list=PLM3Ul-5dVG4WLliO7EMshgCHH1hwbQzNk) <br>
 [MELHOR RB PARA USA EM PROVEDORES VIA RAIDO, MELHOR CUSTO 2023 ATUALIZADO](https://www.youtube.com/watch?v=jAx9qMyP75s) <br>
+[MELHOR AP PARA PROVEDORES VIA RÁDIO 2023](https://www.youtube.com/watch?v=PYSnJ8EP3BA) <br>
