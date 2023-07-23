@@ -26,6 +26,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [MONTANDO MEU PROVEDOR DE INTERNET REDE METRO BARATO](https://www.youtube.com/watch?v=FZZ0fXVRHrc&t=1362s) <br>
 
 [Monte seu Provedor de internet (versão 2019)](https://www.udemy.com/course/monte-seu-provedor/) <br>
+[Curso Provedor Via Rádio](https://servico.mercadolivre.com.br/MLB-3685008914-curso-provedor-via-radio-_JM#position=1&search_layout=stack&type=item&tracking_id=d9714ff9-9c9d-4518-868e-d00e0aa09537) <br>
 
 [[??????]] 
 
