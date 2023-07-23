@@ -25,6 +25,8 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [COMO MONTAR MEU PROVEDOR DE INTERNET BASICO](https://www.youtube.com/watch?v=0YrL4GSKhKQ) <br>
 [MONTANDO MEU PROVEDOR DE INTERNET REDE METRO BARATO](https://www.youtube.com/watch?v=FZZ0fXVRHrc&t=1362s) <br>
 
+[Monte seu Provedor de internet (versão 2019)](https://www.udemy.com/course/monte-seu-provedor/) <br>
+
 [[??????]] 
 
 [Instalação Completa de um Sistema GPON I SLA 01](https://www.youtube.com/watch?v=cxb4_GcrQ0c) <br>
