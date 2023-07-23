@@ -19,3 +19,9 @@
 **Obs:**
 
 - sempre faça teste piloto. Distribua internet durante 20 dias para uma determinada quantidade de clientes <br>
+
+**Projetos por tipo de provedor**
+
+[Projeto provedor cabo]() <br>
+[Projeto provedor rádio/Wi-Fi() <br>
+[Projeto provedor fibra() <br>
