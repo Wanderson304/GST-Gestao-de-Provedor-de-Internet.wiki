@@ -10,3 +10,20 @@
 
 [MONTANDO TORRE DE 18 METRO!!](https://www.youtube.com/watch?v=1yzYiyd4tX4) <br>
 [Montagem de Torre de 18 Metros (Parte 02)](https://www.youtube.com/watch?v=bmxb-PVakFI&t=41s) <br>
+
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 1](https://www.youtube.com/watch?v=YBAKQAM4JAY) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 2](https://www.youtube.com/watch?v=1FwmtqUKOYc) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 3](https://www.youtube.com/watch?v=PPJwBQWTX9U) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 4](https://www.youtube.com/watch?v=8uIP545NB2Y) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 5](https://www.youtube.com/watch?v=EJ3USXPMDSQ&t=13s) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 6](https://www.youtube.com/watch?v=ZspzJJOTE5U&t=60s) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 7](https://www.youtube.com/watch?v=cPLNBtsHO2w) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 8](https://www.youtube.com/watch?v=HAlcPg4Hb-M) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 9](https://www.youtube.com/watch?v=va8xb4tHnic) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 10](https://www.youtube.com/watch?v=lCO41rrGyDA) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 11](https://www.youtube.com/watch?v=9RsFTKSAZK8) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 12](https://www.youtube.com/watch?v=5OeCT9X4-yE) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 13](https://www.youtube.com/watch?v=VOty6e-vreg) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 14](https://www.youtube.com/watch?v=zNoADlmqJ_8) <br>
+[Como fazer uma torre estaiada para internet e telefonia do projeto a instalação Parte 15](https://www.youtube.com/watch?v=XcA2M_UuVoQ) <br>
+
