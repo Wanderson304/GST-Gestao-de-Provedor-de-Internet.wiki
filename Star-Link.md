@@ -7,6 +7,7 @@
 [StarLink: Montagem e primeiras configurações](https://www.youtube.com/watch?v=KYb9nXHFflY) <br>
 [Maneira correta de montar starlink](https://www.youtube.com/watch?v=cKT5IxeHBL4) <br>
 [Instalando a antena de Internet via Satélite STARLINK - Fernando Tech](https://www.youtube.com/watch?v=B5ZKSHEaPiU) <br>
+[STARLINK INTERNET - VALE A PENA? - Detalhes / Comercialização / Unboxing - Vídeo1](https://www.youtube.com/watch?v=DqefTAyVB9w) <br>
 
 [ESTRUTURA PARA REDE CLIENTE INTERNET STARLINK // [[CABO]]- SATELITE ROUTER MIKROTIK](https://www.youtube.com/watch?v=LtSKrXhncjA) <br>
 [ESTRUTURA PARA REDE CLIENTE INTERNET STARLINK // [[RADIO]] - SATELITE ROUTER MIKROTIK](https://www.youtube.com/watch?v=ZTO2SSUi2Jk) <br>
