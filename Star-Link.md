@@ -6,6 +6,7 @@
 [COMO LIGAR OUTRO ROTEADOR NA STARLINK?](https://www.youtube.com/watch?v=RAkchM4zdKU) <br>
 [StarLink: Montagem e primeiras configurações](https://www.youtube.com/watch?v=KYb9nXHFflY) <br>
 [Maneira correta de montar starlink](https://www.youtube.com/watch?v=cKT5IxeHBL4) <br>
+[Instalando a antena de Internet via Satélite STARLINK - Fernando Tech](https://www.youtube.com/watch?v=B5ZKSHEaPiU) <br>
 
 [ESTRUTURA PARA REDE CLIENTE INTERNET STARLINK // [[CABO]]- SATELITE ROUTER MIKROTIK](https://www.youtube.com/watch?v=LtSKrXhncjA) <br>
 [ESTRUTURA PARA REDE CLIENTE INTERNET STARLINK // [[RADIO]] - SATELITE ROUTER MIKROTIK](https://www.youtube.com/watch?v=ZTO2SSUi2Jk) <br>
@@ -16,5 +17,9 @@
 
 [Emerson Luis](https://www.youtube.com/watch?v=bkabxB3ZLYQ) <br>
 [Provedor Com Thiago Silva](https://www.youtube.com/@sabedoriacomthiago) <br>
+
+**Outros**
+
+[STARLINK NA ROÇA, FUNCIONA? Unboxing, Instalação e Testes - COMPLETO](https://www.youtube.com/watch?v=9hX6bTRxJpY) <br>
 
 
