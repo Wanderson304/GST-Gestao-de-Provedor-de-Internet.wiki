@@ -22,6 +22,9 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [Como Montar um provedor via Rádio](https://www.youtube.com/watch?v=w-37lZgQnLM&list=PLAIoFvsPLOrO9XG-8qyX-JgzIRMriX9OV) <br>
 [Como iniciar um provedor de internet via rádio](https://www.youtube.com/watch?v=pKAjRV1Yk9A) <br>
 
+[PROJETO PROVEDOR WIFI - SOLUÇÃO PARA REDES WIFI - CONSULTORIA E CONFIGURAÇÃO DE MIKROTIK PARA REDES](https://www.youtube.com/watch?v=VO_hpLe8iPc) <br>
+[PROVEDOR DE INTERNET VIA RADIO FAÇA VOCÊ MESMO!](https://www.youtube.com/watch?v=rszREEZ7m9Y&t=141s) <br>
+
 [COMO MONTAR MEU PROVEDOR DE INTERNET BASICO](https://www.youtube.com/watch?v=0YrL4GSKhKQ) <br>
 [MONTANDO MEU PROVEDOR DE INTERNET REDE METRO BARATO](https://www.youtube.com/watch?v=FZZ0fXVRHrc&t=1362s) <br>
 
