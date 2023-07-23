@@ -5,3 +5,7 @@
 [Demonstrativo Rede Cabeada UTP](https://www.youtube.com/watch?v=FYx0j7mQ46s) <br>
 [Rede UTP Instalação de cliente](https://www.youtube.com/watch?v=_qqjYxkei_o) <br>
 [Qual Cabo De Rede Ultilizar No Seu Provedor - Cabo de Rede Para Torre e Clientes](https://www.youtube.com/watch?v=vDq5HbKUDwE) - [[Muito importante]]<br>
+
+**Outros**
+
+[Cabo Rede Cat5e 305m Preto Ftp Blindado Net Internet Connect](https://produto.mercadolivre.com.br/MLB-1674384568-cabo-rede-cat5e-305m-preto-ftp-blindado-net-internet-connect-_JM?matt_tool=31508429&matt_word=&matt_source=google&matt_campaign_id=14303413595&matt_ad_group_id=125984286477&matt_match_type=&matt_network=g&matt_device=c&matt_creative=539354956065&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=109545845&matt_product_id=MLB1674384568&matt_product_partition_id=1801222606725&matt_target_id=aud-1967669456294:pla-1801222606725&gclid=Cj0KCQjwn_OlBhDhARIsAG2y6zOmiIQ8SPgMdibUAHoYiBL6qj9UCheErLTy25GRrvOXWtpGAvEshj4aAsEpEALw_wcB) - [[Opção de compra]]<br>
