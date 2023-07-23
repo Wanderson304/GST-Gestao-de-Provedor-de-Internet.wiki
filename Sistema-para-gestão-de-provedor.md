@@ -8,6 +8,7 @@
 [Instalando Mkauth](https://www.youtube.com/watch?v=35NYwEQyrV0&list=RDCMUCRlmpwZNuxK5rVhQD1O5_dg&start_radio=1&rv=35NYwEQyrV0&t=6) <br>
 [Mkauth instalacao utilizacao](https://cursostelecom.com.br/mkauth-instalacao-utilizacao/) <br>
 [Mk-auth PPPoE Server com Radius!](https://www.youtube.com/watch?v=zHqv6Ppv1MY) <br>
+[MK-Auth Instalação e Utilização (versão 2019)](https://www.udemy.com/course/mk-auth-completo/) - Sistema de gestão de Provedor <br> 
 
 [Monte seu Provedor de internet (versão 2019)](https://www.udemy.com/course/monte-seu-provedor/) <br>
 [MK-Auth Instalação e Utilização (versão 2019)](https://www.udemy.com/course/mk-auth-completo/) - Sistema de gestão de Provedor <br> 
