@@ -7,3 +7,6 @@
 [Processo de soldagem dos módulos de Torre](https://www.youtube.com/watch?v=-KjkFY8GMM8) <br>
 [Como montar um gabarito para montagem de módulos de Torres](https://www.youtube.com/watch?v=N0ZYV7SGWUI) <br>
 [Passo a Passo Fabricando um Módulo De Torre](https://www.youtube.com/watch?v=mTuAKFrgdR4) <br>
+
+[MONTANDO TORRE DE 18 METRO!!](https://www.youtube.com/watch?v=1yzYiyd4tX4) <br>
+[Montagem de Torre de 18 Metros (Parte 02)](https://www.youtube.com/watch?v=bmxb-PVakFI&t=41s) <br>
