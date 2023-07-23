@@ -5,4 +5,4 @@
 [Thiago Buenaño](https://www.youtube.com/channel/UCMwau4zUQL0kxDYrndAfj-w) <br>
 [Profissão FTTX](https://www.youtube.com/watch?v=oByjPzhenos) <br>
 [FiberSchool](https://www.youtube.com/watch?v=s8L0jmaFMXw) - [[Escola top de fibra]] <br>
-[MUNDO DA TELECOM VIA RÁDIO](https://www.youtube.com/@VIA_RADIO/videos) - [[Maratonar esse canal<br>
+[MUNDO DA TELECOM VIA RÁDIO](https://www.youtube.com/@VIA_RADIO/videos) - [[Maratonar esse canal]]<br>
