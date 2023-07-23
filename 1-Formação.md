@@ -9,6 +9,7 @@
 Associado a [Mikrotik Redes - Provedor Infraestrutura](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Provedor-%E2%80%90-Estrutura) <br>
 Associado a [Mikrotik-Redes](https://github.com/Wanderson304/Mikrotik-Redes/wiki/1-Forma%C3%A7%C3%A3o) <br>
 Associado a [Rede-Wi-fi](https://github.com/Wanderson304/GSTI-Redes/wiki/Rede-Wi-fi) <br>
+Associado a [Redes-FTTH - Provedor](https://github.com/Wanderson304/GSTI-Redes/wiki/Redes-FTTH) <br>
 
 **Cursos**
 
