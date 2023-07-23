@@ -15,6 +15,7 @@ Associado a [Rede-Wi-fi](https://github.com/Wanderson304/GSTI-Redes/wiki/Rede-Wi
 [MONTANDO MEU PROVEDOR DE INTERNET REDE METRO BARATO](https://www.youtube.com/watch?v=FZZ0fXVRHrc) - OK <br>
 [MEU PROVEDOR DE INTERNET COM FIBRA ÓPTICA!!!](https://www.youtube.com/watch?v=MDLrMKrKHK0) <br>
 [COMO MONTAR UM PROVEDOR DE INTERNET - Dicas de Ouro](https://www.youtube.com/watch?v=3YeoKMtFsVg) <br>
+[Como Montar um provedor via Rádio](https://www.youtube.com/watch?v=w-37lZgQnLM&list=PLAIoFvsPLOrO9XG-8qyX-JgzIRMriX9OV) <br>
 
 [COMO MONTAR MEU PROVEDOR DE INTERNET BASICO](https://www.youtube.com/watch?v=0YrL4GSKhKQ) <br>
 [MONTANDO MEU PROVEDOR DE INTERNET REDE METRO BARATO](https://www.youtube.com/watch?v=FZZ0fXVRHrc&t=1362s) <br>
