@@ -5,3 +5,4 @@
 [Torre com Tubo Galvanizado 6mt](https://www.youtube.com/playlist?list=PLM3Ul-5dVG4UAp7vhsJmP4UXLF3KPQk5y) <br>
 [Montagem de módulos de torre completo.](https://www.youtube.com/watch?v=0Y4ZhIf8iO0) <br>
 [Processo de soldagem dos módulos de Torre](https://www.youtube.com/watch?v=-KjkFY8GMM8) <br>
+[Como montar um gabarito para montagem de módulos de Torres](https://www.youtube.com/watch?v=N0ZYV7SGWUI) <br>
