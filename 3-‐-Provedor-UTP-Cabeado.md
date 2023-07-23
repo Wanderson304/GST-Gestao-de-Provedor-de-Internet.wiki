@@ -5,6 +5,7 @@
 [Demonstrativo Rede Cabeada UTP](https://www.youtube.com/watch?v=FYx0j7mQ46s) <br>
 [Rede UTP Instalação de cliente](https://www.youtube.com/watch?v=_qqjYxkei_o) <br>
 [Qual Cabo De Rede Ultilizar No Seu Provedor - Cabo de Rede Para Torre e Clientes](https://www.youtube.com/watch?v=vDq5HbKUDwE) - [[Muito importante]]<br>
+[Mostrando Minha Torre De Internet Parte 2 -equipamentos internos-](https://www.youtube.com/watch?v=rcn-37CIkQg) <br>
 
 **Outros**
 
