@@ -2,6 +2,8 @@
 
 [rovedor Com Thiago Silva](https://www.youtube.com/@sabedoriacomthiago) -  [[Maratonar esse canal]]<br>
 [MUNDO DA TELECOM VIA RÁDIO](https://www.youtube.com/@VIA_RADIO/videos) - [[Maratonar esse canal]]<br>
+[Canal do provedormikrotik](https://www.youtube.com/@canaldoprovedormikrotik) - [[Maratonar esse canal]]<br><br>
+
 [Rural Net](https://www.youtube.com/@RuralNetInternet) <br>
 
 [Loucos por telecom](https://www.youtube.com/channel/UCWPZRxOJ36fhpX5qn3W4yCA) <br>
