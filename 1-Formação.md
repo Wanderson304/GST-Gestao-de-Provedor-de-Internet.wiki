@@ -43,4 +43,5 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [Como é a Vida de Dono de Pequeno Provedor de internet](https://www.youtube.com/watch?v=dTwysMP2-5c) <br>
 [COMO MONTAR SEU PROPRIO SERVIDOR DE INTERNET 100% FIBRA ÓPTICA /COM QUALIDADE](https://www.youtube.com/watch?v=OslbXT8qWlU) <br>
 [DESCOMPLICANDO SISTEMA GEPON](https://www.youtube.com/watch?v=UH_IMAttev8) <br>
+[Instalação Rural, Internet Via Rádio + Rede Metro!!](https://www.youtube.com/watch?v=mRIWTVKwsco) <br>
 
