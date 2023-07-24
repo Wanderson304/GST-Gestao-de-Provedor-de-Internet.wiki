@@ -22,8 +22,8 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [Como Montar um provedor via Rádio](https://www.youtube.com/watch?v=w-37lZgQnLM&list=PLAIoFvsPLOrO9XG-8qyX-JgzIRMriX9OV) - OK <br>
 [Como iniciar um provedor de internet via rádio](https://www.youtube.com/watch?v=pKAjRV1Yk9A) - OK <br>
 
-[COMO MONTAR MEU PROVEDOR DE INTERNET BASICO](https://www.youtube.com/watch?v=0YrL4GSKhKQ) <br>
-[MONTANDO MEU PROVEDOR DE INTERNET REDE METRO BARATO](https://www.youtube.com/watch?v=FZZ0fXVRHrc&t=1362s) <br>
+[COMO MONTAR MEU PROVEDOR DE INTERNET BASICO](https://www.youtube.com/watch?v=0YrL4GSKhKQ) - OK <br>
+[MONTANDO MEU PROVEDOR DE INTERNET REDE METRO BARATO](https://www.youtube.com/watch?v=FZZ0fXVRHrc&t=1362s) - OK <br>
 
 Siga para [Licenciamento para provedor](https://github.com/Wanderson304/GST-Gestao-de-Provedor-de-Internet/wiki/Licenciamento-para-provedor) depois retorne aqui!!
 
