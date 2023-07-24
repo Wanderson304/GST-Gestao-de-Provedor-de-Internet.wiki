@@ -1,5 +1,6 @@
 **Provedor UTP Cabeado**
 
+[Material Necessário Para Montar Uma Caixa De Atendimento Para Até 6 Cliente](https://www.youtube.com/watch?v=NXG8I1Mm20o) <br>
 [Estrutura provedor rede cabeada basica](https://www.youtube.com/watch?v=Ogcrc7YBzd0&t=80s) <br>
 [Como Montar um Pequeno Provedor do Início](https://www.youtube.com/watch?v=tku3AwHvFQQ&list=PLcQFfTkb86spU0waJNtoZdmPEMhuLNHfq) <br>
 [Demonstrativo Rede Cabeada UTP](https://www.youtube.com/watch?v=FYx0j7mQ46s) <br>
