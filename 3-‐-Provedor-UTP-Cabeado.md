@@ -7,6 +7,7 @@
 [Qual Cabo De Rede Ultilizar No Seu Provedor - Cabo de Rede Para Torre e Clientes](https://www.youtube.com/watch?v=vDq5HbKUDwE) - [[Muito importante]]<br>
 [Mostrando Minha Torre De Internet Parte 2 -equipamentos internos-](https://www.youtube.com/watch?v=rcn-37CIkQg) <br>
 [Pequeno Provedor UTP](https://www.youtube.com/watch?v=PE_y3NIeVEU) <br>
+[Mini provedor cabo utp cat6 shorts](https://www.youtube.com/watch?v=-Z6JX-ywt94) <br>
 
 **Outros**
 
