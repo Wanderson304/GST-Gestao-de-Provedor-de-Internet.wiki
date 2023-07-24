@@ -19,5 +19,7 @@
 [Switch sem fonte](https://www.youtube.com/watch?v=v_kO27JsdwI) <br>
 [Caixa Hermética Rede UTP Provedor](https://www.youtube.com/watch?v=NUXf82KLjfM) <br>
 [Montando Caixa Hermetica Para Novo Pop de Atendimento](https://www.youtube.com/watch?v=zXrjF0AMk9Q) <br>
-
+[Confecciona caixa de terminação UTP - Parte 1](https://www.youtube.com/watch?v=WBKnJIJ-vC0) <br>
+[Confecciona caixa de terminação UTP - Parte 2](https://www.youtube.com/watch?v=RVC0hHVQIrE) <br>
+[REDE UTP# FAZENDO CONECTOR E ALIMENTAÇÃO PRA CAIXA DE ATENDIMENTO](https://www.youtube.com/watch?v=aL17odHbhh4) <br> 
 
