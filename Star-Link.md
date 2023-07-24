@@ -1,5 +1,7 @@
 **Star Link**
 
+[Site Starlink](https://www.starlink.com/) <br>
+
 [INTERNET DA STARLINK PODE SER COMPARTILHADA PARA OUTRAS PESSOAS O QUE VOCÊ ACHA?](youtube.com/watch?v=7LF3omtyMLQ) <br>
 [MONTE UM PROVEDOR USANDO A INTERNET STARLINK PARA COMPARTILHAR](https://www.youtube.com/watch?v=YyN8MrLxU74) <br>
 [Starlink modo Bridge com Mikrotik (removendo roteador da starlink gen1) Testes de Velocidade](https://www.youtube.com/watch?v=B824-mGa0ss) <br>
