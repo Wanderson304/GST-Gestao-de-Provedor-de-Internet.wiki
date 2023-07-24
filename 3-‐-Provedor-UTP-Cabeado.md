@@ -1,5 +1,7 @@
 **Provedor UTP Cabeado**
 
+Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
+
 [Material Necessário Para Montar Uma Caixa De Atendimento Para Até 6 Cliente](https://www.youtube.com/watch?v=NXG8I1Mm20o) <br>
 [Estrutura provedor rede cabeada basica](https://www.youtube.com/watch?v=Ogcrc7YBzd0&t=80s) <br>
 [Como Montar um Pequeno Provedor do Início](https://www.youtube.com/watch?v=tku3AwHvFQQ&list=PLcQFfTkb86spU0waJNtoZdmPEMhuLNHfq) <br>
