@@ -18,6 +18,6 @@
 
 [Switch sem fonte](https://www.youtube.com/watch?v=v_kO27JsdwI) <br>
 [Caixa Hermética Rede UTP Provedor](https://www.youtube.com/watch?v=NUXf82KLjfM) <br>
-[]() <br>
-[]() <br>
+[Montando Caixa Hermetica Para Novo Pop de Atendimento](https://www.youtube.com/watch?v=zXrjF0AMk9Q) <br>
+
 
