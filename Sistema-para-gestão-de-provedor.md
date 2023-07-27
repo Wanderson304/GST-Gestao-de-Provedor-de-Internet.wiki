@@ -30,3 +30,4 @@
 **Outros**
 
 [7 Melhores softwares para provedores de internet](https://www.galaxpay.com.br/post/6-melhores-softwares-para-provedores-de-internet/185) <br>
+[RECEBER A PARCELA DA INTERNET NO CARTÃO DE CRÉDITO VALE A PENA ? - GALAX PAY](https://www.youtube.com/watch?v=b2m4djqHRIY) <br>
