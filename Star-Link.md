@@ -1,6 +1,7 @@
 **Star Link**
 
 [Site Starlink](https://www.starlink.com/) <br>
+[Grupo Star Link no Facebook](https://www.facebook.com/groups/527225395736296/?hoisted_section_header_type=recently_seen&multi_permalinks=877581347367364) <br>
 
 [INTERNET DA STARLINK PODE SER COMPARTILHADA PARA OUTRAS PESSOAS O QUE VOCÊ ACHA?](youtube.com/watch?v=7LF3omtyMLQ) <br>
 [MONTE UM PROVEDOR USANDO A INTERNET STARLINK PARA COMPARTILHAR](https://www.youtube.com/watch?v=YyN8MrLxU74) <br>
