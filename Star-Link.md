@@ -21,6 +21,7 @@
 
 [Emerson Luis](https://www.youtube.com/watch?v=bkabxB3ZLYQ) <br>
 [Provedor Com Thiago Silva](https://www.youtube.com/@sabedoriacomthiago) <br>
+[DK NET TELECOM](https://www.youtube.com/@andersondknettelecom5234) <br>
 
 **Outros**
 
