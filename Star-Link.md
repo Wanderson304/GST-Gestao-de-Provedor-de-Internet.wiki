@@ -25,5 +25,6 @@
 **Outros**
 
 [STARLINK NA ROÇA, FUNCIONA? Unboxing, Instalação e Testes - COMPLETO](https://www.youtube.com/watch?v=9hX6bTRxJpY) <br>
+[INTERNET STARLINK COM MIKROTIK E SINAL WIFI COMO FAZER RENDA EXTRA](https://www.youtube.com/watch?v=bFEC9xLxfKY) <br>
 
 
