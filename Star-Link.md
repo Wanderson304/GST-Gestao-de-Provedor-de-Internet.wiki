@@ -1,4 +1,4 @@
-**Star Link**
+**StarLink**
 
 [Site Starlink](https://www.starlink.com/) <br>
 [Grupo Star Link no Facebook](https://www.facebook.com/groups/527225395736296/?hoisted_section_header_type=recently_seen&multi_permalinks=877581347367364) <br>
