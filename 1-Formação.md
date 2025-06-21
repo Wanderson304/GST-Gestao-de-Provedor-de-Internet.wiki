@@ -56,3 +56,4 @@ Siga para [Licenciamento para provedor](https://github.com/Wanderson304/GST-Gest
 [PTP de 6,32Km Com Cabo Drop](https://www.youtube.com/playlist?list=PLM3Ul-5dVG4WLliO7EMshgCHH1hwbQzNk) <br>
 [MELHOR RB PARA USA EM PROVEDORES VIA RAIDO, MELHOR CUSTO 2023 ATUALIZADO](https://www.youtube.com/watch?v=jAx9qMyP75s) <br>
 [MELHOR AP PARA PROVEDORES VIA RÁDIO 2023](https://www.youtube.com/watch?v=PYSnJ8EP3BA) <br>
+[WIFI a 1KM com CPE Chinesa Barata - Instalação e Configuração](https://www.youtube.com/watch?v=qX2gp9O8OfU) - [[TOP]] <br>
