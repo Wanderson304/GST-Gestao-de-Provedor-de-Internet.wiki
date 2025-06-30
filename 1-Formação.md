@@ -28,8 +28,8 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 
 Siga para [Licenciamento para provedor](https://github.com/Wanderson304/GST-Gestao-de-Provedor-de-Internet/wiki/Licenciamento-para-provedor) depois retorne aqui!!
 
-[Treinamento Provedor](https://www.youtube.com/watch?v=Ncdah0X30t0&list=PLAIoFvsPLOrP2gsw3o3glLc14NidkRhpE&index=1) - [[Analisar a compra desse curso]] <br>
-[Curso Provedor Via Rádio](https://servico.mercadolivre.com.br/MLB-3685008914-curso-provedor-via-radio-_JM#position=1&search_layout=stack&type=item&tracking_id=d9714ff9-9c9d-4518-868e-d00e0aa09537) - [[Em observação]]<br>
+[Treinamento Provedor](https://www.youtube.com/watch?v=Ncdah0X30t0&list=PLAIoFvsPLOrP2gsw3o3glLc14NidkRhpE&index=1) <br>
+[Curso Provedor Via Rádio](https://comunidade.gilsontele.com/curso-monte-seu-provedor/) <br>
 
 [[??????]] 
 
