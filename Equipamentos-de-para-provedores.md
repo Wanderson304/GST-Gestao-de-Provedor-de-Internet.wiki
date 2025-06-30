@@ -28,3 +28,4 @@ _Mercusys_
 [MERCUSYS - PROBLEMAS RESOLVIDO](https://www.youtube.com/watch?v=H-60vL0Ss3w) <br>
 [Como Configurar o ROTEADOR MERCUSYS MW301R 300 Mbps](https://www.youtube.com/watch?v=3_g9JZO1BcA) <br>
 [Como configurar roteador Mercusys MW301R](https://www.youtube.com/watch?v=xPWpoj86n4w) <br>
+[Como configurar o roteador MERCUSYS MW301r do ZERO](https://www.youtube.com/watch?v=d-hCzy94JjI) - [[TOP]] <br>
