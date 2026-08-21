@@ -16,6 +16,7 @@
 [ESTRUTURA PARA REDE CLIENTE INTERNET STARLINK // [[RADIO]] - SATELITE ROUTER MIKROTIK](https://www.youtube.com/watch?v=ZTO2SSUi2Jk) <br>
 [Estrutura Provedor Com StarLink para 10 casas Parte 01](https://www.youtube.com/watch?v=3UyhEcTlatA) <br>
 [Estrutura Provedor Com StarLink para 10 casas Parte 02](https://www.youtube.com/watch?v=wLVpboxAp5I) <br>
+[Formação Provedor com Starlink](https://www.ispcursos.com.br/) - [[BASE]] <br>
 
 **Consultores de implantação**
 
