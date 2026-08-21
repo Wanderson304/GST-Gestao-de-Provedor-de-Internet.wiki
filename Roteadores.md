@@ -1,3 +1,11 @@
+**Roteadores**
+
+[ONU ou ONT - Qual é a melhor escolha para o provedor de internet](https://www.youtube.com/watch?v=aBb867LYjqg) <br>
+[O que é uma ONU de Fibra Óptica? Descubra Tudo Sobre Essa Tecnologia!](https://www.youtube.com/watch?v=T8jnIh-d-dY) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
 _TP-LINK_ <br>
 
 [CONFIGURAR ROTEADOR TP-LINK WIRELESS - TutorialTec](https://www.youtube.com/watch?v=pHuAEwQdMP0) <br>
@@ -7,6 +15,7 @@ _TP-LINK_ <br>
 [Como remover firmware personalizado de roteador TP-link (reset 100 % funcional)](https://www.youtube.com/watch?v=CUMxJXFEWuo) <br>
 [Como CONFIGURAR QUALQUER ROTEADOR TP-LINK pelo CELULAR!](https://www.youtube.com/watch?v=XbHN0pbfGYk) <br>
 [omo configurar Roteador TP LINK como Repetidor Wi Fi](https://www.youtube.com/watch?v=HSDRqCbz-X8) <br>
+[TP-Link EC220-G5: Melhor roteador AC1200 para casa e provedores](https://www.youtube.com/watch?v=i6W3l_zWoG0) - [[2026]] <br>
 
 _Mercusys_
 
