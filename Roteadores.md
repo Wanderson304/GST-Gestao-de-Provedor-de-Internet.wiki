@@ -2,9 +2,6 @@
 
 [ONU ou ONT - Qual é a melhor escolha para o provedor de internet](https://www.youtube.com/watch?v=aBb867LYjqg) <br>
 [O que é uma ONU de Fibra Óptica? Descubra Tudo Sobre Essa Tecnologia!](https://www.youtube.com/watch?v=T8jnIh-d-dY) <br>
-[]() <br>
-[]() <br>
-[]() <br>
 
 _TP-LINK_ <br>
 
