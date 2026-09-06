@@ -12,6 +12,7 @@ Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes
 [Pequeno Provedor UTP](https://www.youtube.com/watch?v=PE_y3NIeVEU) <br>
 [Mini provedor cabo utp cat6 shorts](https://www.youtube.com/watch?v=-Z6JX-ywt94) <br>
 [POP de Provedor via Rádio atendendo 70 clientes (3 Mikrotik e Link da Vivo)](https://www.youtube.com/watch?v=8fl8lq9aG-s) <br>
+[Como montar meu primeiro provedor no cabo UTP](https://www.youtube.com/watch?v=ejxTASFzbB8) - [[BASE]] - 2026 <br>
 
 **Outros**
 
